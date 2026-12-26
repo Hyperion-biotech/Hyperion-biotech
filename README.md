@@ -28,6 +28,10 @@ thesis.
   DNA-free purity matters for resistance-gene qPCR) and signal/fluorescence
   molecules for qPCR.
 
+- 🔗 **[important-sites-utilities](https://github.com/Hyperion-biotech/important-sites-utilities)**
+  — curated important sites and utilities for biotechnology and molecular
+  diagnostics, grouped by task.
+
 ## Interests
 
 Laboratory work, quality and validation, molecular diagnostics, qPCR,
