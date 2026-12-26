@@ -5,8 +5,9 @@
 Biotechnology graduate based in Limburg, Belgium — professional bachelor's
 degree in Agro- and Biotechnology from PXL Diepenbeek (specialisation:
 Biotechnology, cell and gene technology track, 2026). I made a deliberate
-career switch into biotechnology after working in logistics as a stock
-controller since 2017, taking time credit to complete the degree.
+career switch into biotechnology after working in logistics since 2000 —
+as a stock controller with my current employer since 2017 — taking time
+credit to complete the degree.
 
 During my R&D internship at PathoFinder (Maastricht, February–June 2025) I
 worked in an ISO 13485 laboratory on a multiplex qPCR test for detecting
