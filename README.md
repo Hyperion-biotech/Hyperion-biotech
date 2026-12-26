@@ -1,16 +1,34 @@
-## Hi there 👋
+![Hyperion biotech banner](assets/banner.webp)
 
-<!--
-**Hyperion-biotech/Hyperion-biotech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I am Jimmy Huygen 👋
 
-Here are some ideas to get you started:
+Biotechnology graduate based in Limburg, Belgium — professional bachelor's
+degree in Agro- and Biotechnology from PXL Diepenbeek (specialisation:
+Biotechnology, cell and gene technology track, 2026). I made a deliberate
+career switch into biotechnology after working in logistics as a stock
+controller since 2017, taking time credit to complete the degree.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+During my R&D internship at PathoFinder (Maastricht, February–June 2025) I
+worked in an ISO 13485 laboratory on a multiplex qPCR test for detecting
+antibiotic resistance genes in bacteria — also the subject of my bachelor's
+thesis.
+
+## My repositories
+
+- 🧬 **[Bio-tech](https://github.com/Hyperion-biotech/Bio-tech)** — my
+  portfolio: a model BSL-2 laboratory validation protocol (Dutch and
+  English, Markdown, ODT and PDF), covering risk assessment, DQ/IQ/OQ/PQ
+  qualification and release criteria.
+- 🔵 **[plasmids](https://github.com/Hyperion-biotech/plasmids)** — an atlas
+  of 10 classic laboratory plasmids, each with a large circular map of its
+  built-in features.
+- ✂️ **[enzymes](https://github.com/Hyperion-biotech/enzymes)** — reference
+  chapters on restriction enzymes, polymerase enzymes (including why
+  DNA-free purity matters for resistance-gene qPCR) and signal/fluorescence
+  molecules for qPCR.
+
+## Interests
+
+Laboratory work, quality and validation, molecular diagnostics, qPCR,
+biosafety, antibiotic resistance — and the combination of biology and
+technology, from biohacking to longevity.
