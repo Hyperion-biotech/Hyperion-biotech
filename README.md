@@ -28,6 +28,10 @@ thesis.
   DNA-free purity matters for resistance-gene qPCR) and signal/fluorescence
   molecules for qPCR.
 
+- 🧬 **[genomes](https://github.com/Hyperion-biotech/genomes)** — atlas of
+  eight model-organism genomes plus five carnivorous plants, with genome
+  size, gene counts and resources.
+
 - 🔗 **[important-sites-utilities](https://github.com/Hyperion-biotech/important-sites-utilities)**
   — curated important sites and utilities for biotechnology and molecular
   diagnostics, grouped by task.
