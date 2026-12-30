@@ -1,6 +1,6 @@
 ![Hyperion biotech banner](assets/banner.webp)
 
-# Hi, I am Jimmy Huygen 👋
+# Hi, welcome 👋
 
 Biotechnology graduate based in Limburg, Belgium — professional bachelor's
 degree in Agro- and Biotechnology from PXL Diepenbeek (specialisation:
